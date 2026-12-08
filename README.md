@@ -14,19 +14,7 @@
 
 ## 👋 About me
 
-I'm Rohith, a second-year student at IIT Indore studying Metallurgy and Materials Science. Metals are my degree; AI is what I can't stop building. I started about 8 months ago and haven't stopped since.
-
-I learn by building things from the ground up: read the paper, write the code, break it, measure it, and only then call it done. Right now I care most about language models, tool-using agents, retrieval and making inference faster.
-
-| | |
-|---|---|
-| 🎓 **University** | IIT Indore '29 |
-| 🧠 **Obsession** | Building AI systems from the ground up |
-| 🎯 **Looking for** | AI/ML internships at startups and AI labs |
-
-> 💡 *I read the attention paper. Then I coded it. Then I shipped it.*
->
-> ⚙️ *Every model I build, I want to understand why it works.*
+<p align="center"><img width="100%" src="assets/about.svg" alt="Metals are my degree, AI is what I build. I learn from the ground up: read the paper, write the code, break it, measure it. Right now: language models, tool-using agents, retrieval and faster inference. IIT Indore, batch 2029, Metallurgy and Materials. 8 months in AI/ML. Looking for AI/ML internships at startups and AI labs."/></p>
 
 ## 🔭 What I work on
 
