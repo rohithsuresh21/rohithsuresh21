@@ -8,13 +8,13 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge)](https://instagram.com/rohith._.ms.21)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:rohithsuresh2107@gmail.com)
 
-<img width="95%" alt="Terminal: Rohith M S, IIT Indore, open to AI/ML internships" src="assets/terminal.svg"/>
+<img width="95%" alt="Terminal: Rohith M S, IIT Indore, open to AI/ML internships" src="assets/terminal-v2.svg"/>
 
 </div>
 
 ## 👋 About me
 
-<p align="center"><img width="100%" src="assets/about.svg" alt="I build AI from the ground up. How I learn: read the paper, write the code, break it, measure it. Right now: language models, tool-using agents, retrieval and faster inference. IIT Indore, batch 2029, B.Tech, second year. 8 months in AI/ML. Looking for AI/ML internships at startups and AI labs."/></p>
+<p align="center"><img width="100%" src="assets/about-v2.svg" alt="I build AI from the ground up. How I learn: read the paper, write the code, break it, measure it. Right now: language models, tool-using agents, retrieval and faster inference. IIT Indore, batch 2029, B.Tech, second year. 8 months in AI/ML. Looking for AI/ML internships at startups and AI labs."/></p>
 
 ## 🔭 What I work on
 
