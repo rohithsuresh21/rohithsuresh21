@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170"><style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif;fill:#f1efe9}.p{animation:p 2.4s ease-in-out infinite}@keyframes p{0%,100%{opacity:.2}50%{opacity:1}}.m{animation:m 3.5s ease-in-out infinite}@keyframes m{0%,100%{transform:translateX(0)}50%{transform:translateX(30px)}}.l{stroke-dasharray:1;animation:w 3.5s ease-in-out infinite}@keyframes w{0%{stroke-dashoffset:1}60%,100%{stroke-dashoffset:0}}</style>
+<rect x="1" y="1" width="438" height="168" rx="18" fill="#0b0b0d" stroke="#56d4dd" stroke-opacity=".55" stroke-width="2"/><path class="l" pathLength="1" d="M292 44h30l8-22 12 44 10-30 8 8h46" fill="none" stroke="#56d4dd" stroke-width="3" stroke-linejoin="round"/>
+<circle class="p" cx="28" cy="31" r="5" fill="#56d4dd"/><text x="40" y="36" font-size="13" style="fill:#56d4dd">Live</text>
+<text x="22" y="78" font-size="20" font-weight="800">Mental Health Digital Twin</text>
+<text x="22" y="104" font-size="14" style="fill:#a3a3ab">Check-ins turned into personal risk</text><text x="22" y="124" font-size="14" style="fill:#a3a3ab">signals. Built by a team of six.</text>
+<rect x="22" y="136" width="106" height="24" rx="12" fill="#56d4dd"/><text x="75" y="153" font-size="13" font-weight="700" text-anchor="middle" style="fill:#0b0b0d">Open demo</text></svg>
