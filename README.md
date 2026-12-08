@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Rohith M S" src="https://capsule-render.vercel.app/api?type=venom&color=0:7c3aed,50:2563eb,100:06b6d4&height=230&text=ROHITH%20M%20S&fontSize=70&fontColor=ffffff&animation=twinkling&desc=Metallurgist%20by%20degree.%20AI%20engineer%20by%20obsession.&descSize=18&descAlignY=72"/>
+<img width="100%" alt="Rohith M S" src="https://capsule-render.vercel.app/api?type=venom&color=0:7c3aed,50:2563eb,100:06b6d4&height=230&text=ROHITH%20M%20S&fontSize=70&fontColor=ffffff&animation=twinkling&desc=AI%20engineer%20by%20obsession.&descSize=18&descAlignY=72"/>
 
 <img alt="I read the paper, code it, then ship it" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=7C3AED&center=true&vCenter=true&width=700&lines=I+read+the+attention+paper.;Then+I+coded+it.;Then+I+shipped+it."/>
 
@@ -14,7 +14,7 @@
 
 ## 👋 About me
 
-<p align="center"><img width="100%" src="assets/about.svg" alt="Metals are my degree, AI is what I build. I learn from the ground up: read the paper, write the code, break it, measure it. Right now: language models, tool-using agents, retrieval and faster inference. IIT Indore, batch 2029, Metallurgy and Materials. 8 months in AI/ML. Looking for AI/ML internships at startups and AI labs."/></p>
+<p align="center"><img width="100%" src="assets/about.svg" alt="I build AI from the ground up. How I learn: read the paper, write the code, break it, measure it. Right now: language models, tool-using agents, retrieval and faster inference. IIT Indore, batch 2029, B.Tech, second year. 8 months in AI/ML. Looking for AI/ML internships at startups and AI labs."/></p>
 
 ## 🔭 What I work on
 
