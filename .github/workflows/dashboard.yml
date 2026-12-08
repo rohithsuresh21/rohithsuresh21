@@ -1,6 +1,6 @@
-name: snake
+name: dashboard
 on:
-  schedule: [{cron: "0 0 * * *"}]
+  schedule: [{cron: "17 */3 * * *"}]
   workflow_dispatch:
   push: {branches: [main]}
 permissions:
@@ -9,12 +9,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+      - uses: actions/checkout@v4
+      - run: python3 scripts/dashboard.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

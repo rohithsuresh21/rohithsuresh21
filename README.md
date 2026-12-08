@@ -48,16 +48,7 @@ flowchart LR
 
 ## 📊 Activity
 
-<p align="center">
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=rohithsuresh21&theme=tokyonight&hide_border=true&show_icons=true"/>
-<img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=rohithsuresh21&theme=tokyonight&hide_border=true"/>
-</p>
-<p align="center"><img width="95%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=rohithsuresh21&theme=tokyo-night&hide_border=true&area=true"/></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohithsuresh21/rohithsuresh21/output/snake-dark.svg"/>
-  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/rohithsuresh21/rohithsuresh21/output/snake.svg"/>
-</picture>
+<p align="center"><img width="100%" alt="Contributions, streaks and yearly activity heatmap" src="https://raw.githubusercontent.com/rohithsuresh21/rohithsuresh21/output/dashboard.svg"/></p>
 
 <div align="center">
 
