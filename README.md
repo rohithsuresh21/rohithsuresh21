@@ -12,6 +12,22 @@
 
 </div>
 
+## 👋 About me
+
+I'm Rohith, a second-year student at IIT Indore studying Metallurgy and Materials Science. Metals are my degree; AI is what I can't stop building. I started about 8 months ago and haven't stopped since.
+
+I learn by building things from the ground up: read the paper, write the code, break it, measure it, and only then call it done. Right now I care most about language models, tool-using agents, retrieval and making inference faster.
+
+| | |
+|---|---|
+| 🎓 **University** | IIT Indore '29 |
+| 🧠 **Obsession** | Building AI systems from the ground up |
+| 🎯 **Looking for** | AI/ML internships at startups and AI labs |
+
+> 💡 *I read the attention paper. Then I coded it. Then I shipped it.*
+>
+> ⚙️ *Every model I build, I want to understand why it works.*
+
 ## 🔭 What I work on
 
 <p align="center">
@@ -23,15 +39,61 @@
 <img width="48%" src="assets/systems.svg" alt="Shipping AI: APIs, vision pipelines, faster inference"/>
 </p>
 
-## 🧰 Toolbox
+<div align="center">
 
-<p align="center"><img alt="Python, C++, PyTorch, scikit-learn, FastAPI, Docker, MySQL, Linux, Git, Vercel" src="https://skillicons.dev/icons?i=py,cpp,pytorch,sklearn,fastapi,docker,mysql,linux,git,vercel&perline=10"/></p>
+## ⚡ What I Actually Build
 
-<p align="center">
+![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-Full_Stack-7B7FF5?style=for-the-badge)
+![LLMs from Scratch](https://img.shields.io/badge/LLMs_from_Scratch-GPT--2_Architecture-2ECC87?style=for-the-badge)
+![Vector Databases](https://img.shields.io/badge/Vector_Databases-Qdrant_%2B_Embeddings-F5A623?style=for-the-badge)
+![FastAPI Backend](https://img.shields.io/badge/FastAPI_Backend-Production_Ready-7B7FF5?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-PyTorch_%2B_Fine--tuning-2ECC87?style=for-the-badge)
 
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+## 🧠 Tech Stack
 
-</p>
+**Languages**
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+**AI / ML / Deep Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+
+**LLM / GenAI Stack**
+
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+**Backend / Tools**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+
+**What I understand deeply (not just use):**
+
+![](https://img.shields.io/badge/Transformers-7B7FF5?style=flat-square)
+![](https://img.shields.io/badge/Self--Attention-7B7FF5?style=flat-square)
+![](https://img.shields.io/badge/Cross--Attention-7B7FF5?style=flat-square)
+![](https://img.shields.io/badge/Tokenization-7B7FF5?style=flat-square)
+![](https://img.shields.io/badge/RAG-2ECC87?style=flat-square)
+![](https://img.shields.io/badge/Vector--Embeddings-2ECC87?style=flat-square)
+![](https://img.shields.io/badge/Neural--Networks-2ECC87?style=flat-square)
+![](https://img.shields.io/badge/Backpropagation-2ECC87?style=flat-square)
+![](https://img.shields.io/badge/Fine--Tuning-F5A623?style=flat-square)
+![](https://img.shields.io/badge/Semantic--Search-F5A623?style=flat-square)
+
+</div>
 
 ## 🧠 How I think
 
@@ -45,6 +107,8 @@ flowchart LR
 <p align="center"><img width="100%" alt="Contributions, streaks and yearly activity heatmap" src="https://raw.githubusercontent.com/rohithsuresh21/rohithsuresh21/output/dashboard.svg"/></p>
 
 <div align="center">
+
+*"I trained a GPT from scratch before my 2nd semester."*
 
 ![Profile views](https://komarev.com/ghpvc/?username=rohithsuresh21&color=7c3aed&style=for-the-badge)
 
