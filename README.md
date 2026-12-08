@@ -1,121 +1,68 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7B7FF5&height=200&section=header&text=ROHITH%20MS&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Metallurgist%20by%20degree.%20AI%20Engineer%20by%20obsession.&descAlignY=55&descColor=2ECC87" width="100%"/>
 
+<img width="100%" alt="Rohith M S" src="https://capsule-render.vercel.app/api?type=venom&color=0:7c3aed,50:2563eb,100:06b6d4&height=230&text=ROHITH%20M%20S&fontSize=70&fontColor=ffffff&animation=twinkling&desc=Metallurgist%20by%20degree.%20AI%20engineer%20by%20obsession.&descSize=18&descAlignY=72"/>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7B7FF5&center=true&vCenter=true&width=900&lines=AIML+Enthusiast+diving+into+algorithms+%26+neural+networks.;Read+the+paper.+Coded+it.+Shipped+it.;8+months+in.+Haven't+stopped+once.)
+<img alt="I read the paper, code it, then ship it" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=7C3AED&center=true&vCenter=true&width=700&lines=I+read+the+attention+paper.;Then+I+coded+it.;Then+I+shipped+it."/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://linkedin.com/in/rohith-m-s-964511378)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge)](https://instagram.com/rohith._.ms.21)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:rohithsuresh2107@gmail.com)
+
+<img width="95%" alt="Terminal: Rohith M S, IIT Indore, open to AI/ML internships" src="assets/terminal.svg"/>
+
 </div>
 
----
+## 🚀 Shipped
+
+<p align="center">
+<a href="https://small-gpt-showcase.vercel.app"><img width="48%" src="assets/small-gpt.svg" alt="Small GPT: A transformer written from scratch. 10.8M params · runs in browser"/></a>
+<a href="https://toolcall-showcase.vercel.app"><img width="48%" src="assets/atr.svg" alt="ATR · Tool Reasoning: Qwen3-1.7B fine-tuned to search. 2-hop: 93.3% · overall: 69%*"/></a>
+</p>
+<p align="center">
+<a href="https://cognitive-assistant-showcase.vercel.app"><img width="48%" src="assets/mca.svg" alt="Cognitive Assistant: Ask your own documents. RAG · Qdrant · Gemini optional"/></a>
+<a href="https://sentineliq-showcase.vercel.app"><img width="48%" src="assets/sentinel.svg" alt="SentinelIQ: Restricted-zone intrusion alerts. YOLOv11 · FastAPI · Telegram"/></a>
+</p>
+<p align="center">
+<a href="https://signalpost-showcase.vercel.app"><img width="48%" src="assets/signal.svg" alt="Signalpost: Company facts with sources. Norwegian public registry"/></a>
+<a href="https://imggen-showcase.vercel.app"><img width="48%" src="assets/studio.svg" alt="Image Studio: Generate, then edit by prompt. LCM · 4 steps · local GPU"/></a>
+</p>
+
+<sub>Code: [Small GPT](https://github.com/rohithsuresh21/small-gpt-by-me) · [ATR · Tool Reasoning](https://github.com/rohithsuresh21/ToolCall) · [Cognitive Assistant](https://github.com/rohithsuresh21/multimodal-cognitive-assistant) · [SentinelIQ](https://github.com/rohithsuresh21/TensorTitans_Ml_PS) · [Signalpost](https://github.com/rohithsuresh21/BuilderAI-signalpost-Hackathon) · [Image Studio](https://github.com/rohithsuresh21/IMG_acceleration)<br/>* 100 held-out synthetic tasks; 0% on the organisers' 54-example probe.</sub>
+
+## 🧰 Toolbox
+
+<p align="center"><img alt="Python, C++, PyTorch, scikit-learn, FastAPI, Docker, MySQL, Linux, Git, Vercel" src="https://skillicons.dev/icons?i=py,cpp,pytorch,sklearn,fastapi,docker,mysql,linux,git,vercel&perline=10"/></p>
+
+<p align="center">
+
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+
+</p>
+
+## 🧠 How I think
+
+```mermaid
+flowchart LR
+  A[Read the paper] --> B[Code it from scratch] --> C[Measure honestly] --> D[Ship it] --> A
+```
+
+## 📊 Activity
+
+<p align="center">
+<img height="170" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=rohithsuresh21&theme=tokyonight&hide_border=true&show_icons=true"/>
+<img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=rohithsuresh21&theme=tokyonight&hide_border=true"/>
+</p>
+<p align="center"><img width="95%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=rohithsuresh21&theme=tokyo-night&hide_border=true&area=true"/></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohithsuresh21/rohithsuresh21/output/snake-dark.svg"/>
+  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/rohithsuresh21/rohithsuresh21/output/snake.svg"/>
+</picture>
 
 <div align="center">
 
-### 🔬 <span>Rohith M S</span>
+![Profile views](https://komarev.com/ghpvc/?username=rohithsuresh21&color=7c3aed&style=for-the-badge)
 
-</div>
-
-| | |
-|---|---|
-| 🎓 **University** | IIT Indore '29 |
-| 🧠 **Obsession** | Building AI systems from the ground up |
-| ⚡ **Timeline** | 8 months in. Haven't stopped once. |
-| 🔨 **Currently Building** | Multimodal Cognitive Assistant — Local RAG + LLM + Vector DB |
-
-**Philosophy:**
-
-> 💡 *I read the attention paper. Then I coded it. Then I shipped it.*
->
-> ⚙️ *No cloud. No shortcuts. Just understanding.*
->
-> 🎯 *Every model I build, I understand why it works.*
-
----
-
-<!-- Snake Game Repo View -->
-
-
-<div align="center">
-
-## ⚡ What I Actually Build
-
-![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-Full_Stack-7B7FF5?style=for-the-badge)
-![LLMs from Scratch](https://img.shields.io/badge/LLMs_from_Scratch-GPT--2_Architecture-2ECC87?style=for-the-badge)
-![Vector Databases](https://img.shields.io/badge/Vector_Databases-Qdrant_%2B_Embeddings-F5A623?style=for-the-badge)
-![FastAPI Backend](https://img.shields.io/badge/FastAPI_Backend-Production_Ready-7B7FF5?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-PyTorch_%2B_Fine--tuning-2ECC87?style=for-the-badge)
-
-## 🧠 Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-**AI / ML / Deep Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-
-**LLM / GenAI Stack**
-
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-
-**Backend / Tools**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-**What I understand deeply (not just use):**
-
-![](https://img.shields.io/badge/Transformers-7B7FF5?style=flat-square)
-![](https://img.shields.io/badge/Self--Attention-7B7FF5?style=flat-square)
-![](https://img.shields.io/badge/Cross--Attention-7B7FF5?style=flat-square)
-![](https://img.shields.io/badge/Tokenization-7B7FF5?style=flat-square)
-![](https://img.shields.io/badge/RAG-2ECC87?style=flat-square)
-![](https://img.shields.io/badge/Vector--Embeddings-2ECC87?style=flat-square)
-![](https://img.shields.io/badge/Neural--Networks-2ECC87?style=flat-square)
-![](https://img.shields.io/badge/Backpropagation-2ECC87?style=flat-square)
-![](https://img.shields.io/badge/Fine--Tuning-F5A623?style=flat-square)
-![](https://img.shields.io/badge/Semantic--Search-F5A623?style=flat-square)
-
----
-
-## 🌐 Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rohith-m-s-964511378)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rohith._.ms.21)
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/1497592055764090964)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rohithsuresh2107@gmail.com)
-
----
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=rohithsuresh21&theme=darcula&hide_border=false&include_all_commits=false&count_private=false)
-
-![](https://streak-stats.demolab.com/?user=rohithsuresh21&theme=darcula&hide_border=false)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rohithsuresh21&theme=darcula&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=rohithsuresh21&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-
-<div align="center">
-
-*"I trained a GPT from scratch before my 2nd semester."*
-
-[![](https://komarev.com/ghpvc/?username=rohithsuresh21&color=blueviolet)](https://github.com/rohithsuresh21)
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:7c3aed&height=110&section=footer"/>
 
 </div>
