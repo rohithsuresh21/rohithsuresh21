@@ -36,9 +36,9 @@ def render(days,today):
         if r==0 and d.month!=last:
             if x-lx>30:s+=f'<text class="m" x="{x:.1f}" y="130">{d:%b}</text>';lx=x
             last=d.month
-    s+=f'<text class="m" x="30" y="298">Updated {today:%d %b %Y} (UTC)</text><text class="m" x="720" y="298">Less</text>'
+    s+=f'<text class="m" x="30" y="298">Updated {today:%d %b %Y} (IST)</text><text class="m" x="720" y="298">Less</text>'
     for i,c in enumerate(cols):s+=f'<rect x="{756+i*17}" y="287" width="13" height="13" rx="3" fill="{c}"/>'
     return s+'<text class="m" x="845" y="298">More</text></svg>'
 if __name__=='__main__':
     os.makedirs('dist',exist_ok=True)
-    open('dist/dashboard.svg','w').write(render(fetch(os.environ['LOGIN']),dt.datetime.now(dt.timezone.utc).date()))
+    open('dist/dashboard.svg','w').write(render(fetch(os.environ['LOGIN']),dt.datetime.now(dt.timezone(dt.timedelta(hours=5,minutes=30))).date()))

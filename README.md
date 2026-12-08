@@ -12,22 +12,16 @@
 
 </div>
 
-## 🚀 Shipped
+## 🔭 What I work on
 
 <p align="center">
-<a href="https://small-gpt-showcase.vercel.app"><img width="48%" src="assets/small-gpt.svg" alt="Small GPT: A transformer written from scratch. 10.8M params · runs in browser"/></a>
-<a href="https://toolcall-showcase.vercel.app"><img width="48%" src="assets/atr.svg" alt="ATR · Tool Reasoning: Qwen3-1.7B fine-tuned to search. 2-hop: 93.3% · overall: 69%*"/></a>
+<img width="48%" src="assets/llm.svg" alt="Language models: Transformers, tokenizers, training loops"/>
+<img width="48%" src="assets/agents.svg" alt="Agents and fine-tuning: Tool use, LoRA, honest evaluation"/>
 </p>
 <p align="center">
-<a href="https://cognitive-assistant-showcase.vercel.app"><img width="48%" src="assets/mca.svg" alt="Cognitive Assistant: Ask your own documents. RAG · Qdrant · Gemini optional"/></a>
-<a href="https://sentineliq-showcase.vercel.app"><img width="48%" src="assets/sentinel.svg" alt="SentinelIQ: Restricted-zone intrusion alerts. YOLOv11 · FastAPI · Telegram"/></a>
+<img width="48%" src="assets/rag.svg" alt="Retrieval and RAG: Embeddings, vector search, grounding"/>
+<img width="48%" src="assets/systems.svg" alt="Shipping AI: APIs, vision pipelines, faster inference"/>
 </p>
-<p align="center">
-<a href="https://signalpost-showcase.vercel.app"><img width="48%" src="assets/signal.svg" alt="Signalpost: Company facts with sources. Norwegian public registry"/></a>
-<a href="https://imggen-showcase.vercel.app"><img width="48%" src="assets/studio.svg" alt="Image Studio: Generate, then edit by prompt. LCM · 4 steps · local GPU"/></a>
-</p>
-
-<sub>Code: [Small GPT](https://github.com/rohithsuresh21/small-gpt-by-me) · [ATR · Tool Reasoning](https://github.com/rohithsuresh21/ToolCall) · [Cognitive Assistant](https://github.com/rohithsuresh21/multimodal-cognitive-assistant) · [SentinelIQ](https://github.com/rohithsuresh21/TensorTitans_Ml_PS) · [Signalpost](https://github.com/rohithsuresh21/BuilderAI-signalpost-Hackathon) · [Image Studio](https://github.com/rohithsuresh21/IMG_acceleration)<br/>* 100 held-out synthetic tasks; 0% on the organisers' 54-example probe.</sub>
 
 ## 🧰 Toolbox
 
